@@ -1,0 +1,12 @@
+hls_prj/
+*.log
+*.xo
+*.xclbin
+hbm_bench_host
+_x/
+.Xil/
+cosim_prj/
+build_*/
+cosim_prj/
+*.xclbin
+!results_*/

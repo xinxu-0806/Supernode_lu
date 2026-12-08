@@ -1,0 +1,8 @@
+k_m2a3s3 flags=[-DMUL_IMPL=maxdsp -DMUL_LAT=2 -DADD_IMPL=fabric -DADD_LAT=3 -DSUB_IMPL=fabric -DSUB_LAT=3] latency 25 interval 1 clock_est 4.084 DSP 768 FF 109097 LUT 112704
+k_m3a3s4 flags=[-DMUL_IMPL=maxdsp -DMUL_LAT=3 -DADD_IMPL=fabric -DADD_LAT=3 -DSUB_IMPL=fabric -DSUB_LAT=4] latency 27 interval 1 clock_est 2.778 DSP 768 FF 109227 LUT 112704
+k_m3a3s3 flags=[-DMUL_IMPL=maxdsp -DMUL_LAT=3 -DADD_IMPL=fabric -DADD_LAT=3 -DSUB_IMPL=fabric -DSUB_LAT=3] latency 26 interval 1 clock_est 2.778 DSP 768 FF 109098 LUT 112704
+k_m3a4s4 flags=[-DMUL_IMPL=maxdsp -DMUL_LAT=3 -DADD_IMPL=fabric -DADD_LAT=4 -DSUB_IMPL=fabric -DSUB_LAT=4] latency 31 interval 1 clock_est 2.537 DSP 768 FF 109231 LUT 112704
+k_m3a2s2 flags=[-DMUL_IMPL=maxdsp -DMUL_LAT=3 -DADD_IMPL=fabric -DADD_LAT=2 -DSUB_IMPL=fabric -DSUB_LAT=2] latency 21 interval 1 clock_est 5.254 DSP 768 FF 109093 LUT 112704
+k_m2a2s3 flags=[-DMUL_IMPL=maxdsp -DMUL_LAT=2 -DADD_IMPL=fabric -DADD_LAT=2 -DSUB_IMPL=fabric -DSUB_LAT=3] latency 21 interval 1 clock_est 5.254 DSP 768 FF 109093 LUT 112704
+k_m3a3s2 flags=[-DMUL_IMPL=maxdsp -DMUL_LAT=3 -DADD_IMPL=fabric -DADD_LAT=3 -DSUB_IMPL=fabric -DSUB_LAT=2] latency 25 interval 1 clock_est 5.254 DSP 768 FF 109097 LUT 112704
+k_md3a3s3 flags=[-DMUL_IMPL=meddsp -DMUL_LAT=3 -DADD_IMPL=fabric -DADD_LAT=3 -DSUB_IMPL=fabric -DSUB_LAT=3] latency 26 interval 1 clock_est 3.083 DSP 256 FF 121130 LUT 149824

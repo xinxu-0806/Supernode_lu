@@ -1,0 +1,11 @@
+case    result  diags    compute   cyc_per_diag   diag_t_end      total
+exw1    PASSED      8        632           79.0          931       1061
+exw2    PASSED      8       1096          137.0         1393       1525
+exw3    PASSED      8       1600          200.0         1898       2032
+exw4    PASSED      8       2144          268.0         2443       2579
+exw6    PASSED      8       3352          419.0         3657       3797
+exw8    PASSED      8       4720          590.0         5029       5173
+exw12   PASSED      8       7936          992.0         8259       8411
+exw16   PASSED      8      11792         1474.0        12133      12298
+expk2   PASSED      1       1474         1474.0         1623       1788
+expk4   PASSED      1       1474         1474.0         1623       1788

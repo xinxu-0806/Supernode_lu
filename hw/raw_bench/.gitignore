@@ -1,0 +1,12 @@
+hls_prj/
+cosim_prj/
+build/
+*.log
+*.xo
+*.xclbin
+raw_bench_host
+_x/
+.Xil/
+run_hls.out
+run_hls.pid
+link.pid

@@ -1,0 +1,12 @@
+matrices/
+build/
+*.o
+*.a
+*.mtx
+*.tar.gz
+!third_party/suitesparse/lib/**/*.a
+# raw run outputs never go into git (aggregated tables live in docs/)
+results/*
+!results/stats/
+results/stats/*
+!results/stats/.gitkeep

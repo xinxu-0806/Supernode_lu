@@ -1,0 +1,9 @@
+csim_m0
+build/
+build_*/
+*.log
+host_m0
+csim_m0_mut
+csim_m0_dev
+build_fp
+build_util

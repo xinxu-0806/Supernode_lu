@@ -1,0 +1,12 @@
+a_md5 FAILED (see work/a_md5/run.log)
+a_md6 FAILED (see work/a_md6/run.log)
+a_fd5 flags=[-DADD_IMPL=fulldsp -DADD_LAT=5] latency 35 interval 1 clock_est 2.955 DSP 1280 FF 139125 LUT 74108
+a_fd6 flags=[-DADD_IMPL=fulldsp -DADD_LAT=6] latency 39 interval 1 clock_est 2.569 DSP 1280 FF 139129 LUT 74108
+a_fab4 flags=[-DADD_IMPL=fabric -DADD_LAT=4] latency 31 interval 1 clock_est 2.569 DSP 800 FF 103121 LUT 107708
+a_fab5 flags=[-DADD_IMPL=fabric -DADD_LAT=5] latency 35 interval 1 clock_est 2.569 DSP 800 FF 103125 LUT 107708
+a_pd5 FAILED (see work/a_pd5/run.log)
+a_fab3 flags=[-DADD_IMPL=fabric -DADD_LAT=3] latency 27 interval 1 clock_est 2.778 DSP 800 FF 103117 LUT 107708
+m_md3 flags=[-DMUL_IMPL=meddsp -DMUL_LAT=3] latency 42 interval 1 clock_est 3.083 DSP 768 FF 151164 LUT 111228
+m_fab2 flags=[-DMUL_IMPL=fabric -DMUL_LAT=2] latency 41 interval 1 clock_est 4.843 DSP 512 FF 162939 LUT 219260
+m_fab3 flags=[-DMUL_IMPL=fabric -DMUL_LAT=3] latency 42 interval 1 clock_est 2.625 DSP 512 FF 162940 LUT 219260
+m_max3 flags=[-DMUL_IMPL=maxdsp -DMUL_LAT=3] latency 42 interval 1 clock_est 2.569 DSP 1280 FF 139132 LUT 74108

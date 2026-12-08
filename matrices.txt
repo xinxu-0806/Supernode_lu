@@ -1,0 +1,41 @@
+# Group/Name per line (SuiteSparse). Sections follow DESIGN_v0 section 12.
+# Group names of the core set were verified against the "% name: Group/Name" banner of local files.
+# [core]
+Hamm/add20
+TAMU_SmartGridCenter/ACTIVSg2000
+HB/sherman3
+MathWorks/Pd
+Oberwolfach/flowmeter5
+Gaertner/pesa
+GHS_indef/tuma2
+Sandia/mult_dcop_03
+Grund/poli4
+ATandT/onetone2
+Rajat/rajat26
+QLi/crashbasis
+Botonakis/thermomech_dK
+Williams/mc2depi
+McRae/ecology1
+# [extended]  (groups from DESIGN_v0; those with a local file were confirmed by its banner, the others are NOT verified)
+Sandia/ASIC_320k
+Rajat/rajat30
+ATandT/pre2
+Sandia/ASIC_680k
+Hamrle/Hamrle3
+Freescale/Freescale1
+Freescale/FullChip
+Janna/ML_Laplace
+# [cpu-only]  exceed the 8 GB spec (FP32 factors > 8 GiB at W=8/16/32): not in the FPGA evaluation set, CPU statistics only
+Bourchtein/atmosmodd
+Bourchtein/atmosmodl
+Janna/Transport
+Janna/ML_Geer
+# cage13: nnz(L+U) exceeds 2^32-1 (HiSLU symbolic.cpp:154), so V_row*4 >= 16 GiB: beyond the spec; HiSLU cannot analyse it (32-bit counters)
+vanHeukelum/cage13
+# [dense]
+HB/psmigr_1
+Norris/heart1
+Simon/raefsky3
+FIDAP/ex11
+TSOPF/TSOPF_RS_b300_c3
+Bova/rma10

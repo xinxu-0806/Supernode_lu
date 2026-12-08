@@ -1,0 +1,7 @@
+csim_shell
+csim_dbg
+work.out/
+build/
+*.log
+build_prev_*/
+build_round*/
